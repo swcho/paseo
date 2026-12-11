@@ -3158,6 +3158,10 @@ export const ptBR: TranslationResources = {
         title: "Estrutura do chat",
         description: "Mostrar uma estrutura para navegar entre prompts",
       },
+      promptAnchor: {
+        title: "Manter o prompt enviado visível",
+        description: "Mostra o prompt enviado perto do topo enquanto a resposta aparece abaixo",
+      },
       sidebar: {
         view: {
           title: "Visualização da barra lateral",

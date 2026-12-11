@@ -56,6 +56,10 @@ export type DisclosureTriggerEdge = "top" | "bottom";
 export interface StreamViewportHandle {
   /** Give keyboard navigation back to the scrolling surface on web. */
   focus?: () => void;
+  /**
+   * With `promptAnchorEnabled`, "message-sent" anchors the sent prompt near the top of the viewport
+   * instead, and the reply grows below it without following (`prompt-anchor.ts`).
+   */
   scrollToBottom: (reason?: BottomAnchorLocalRequest["reason"]) => void;
   prepareForViewportChange: () => void;
   /**
@@ -112,6 +116,11 @@ export interface StreamRenderInput {
   // The chat column's max width. The web viewport estimates unmeasured row heights with it.
   contentMaxWidth: number | undefined;
   outlineInset?: number;
+  /**
+   * A sent prompt settles near the top of the viewport and the reply grows below it
+   * (`prompt-anchor.ts`). Off, a sent prompt follows the end. Only the web viewport anchors today.
+   */
+  promptAnchorEnabled?: boolean;
 }
 
 export interface ResolveStreamRenderStrategyInput {

@@ -3178,6 +3178,11 @@ export const fr: TranslationResources = {
         title: "Plan de la discussion",
         description: "Afficher un plan pour naviguer entre les prompts",
       },
+      promptAnchor: {
+        title: "Garder le prompt envoyé visible",
+        description:
+          "Affiche le prompt envoyé près du haut pendant que la réponse apparaît en dessous",
+      },
       sidebar: {
         view: {
           title: "Vue de la barre latérale",

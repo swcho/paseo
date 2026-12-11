@@ -3075,6 +3075,10 @@ export const zhCN: TranslationResources = {
         title: "聊天大纲",
         description: "显示用于在提示词之间跳转的大纲",
       },
+      promptAnchor: {
+        title: "保持已发送的提示可见",
+        description: "回复在下方显示时，将已发送的提示保持在顶部附近",
+      },
       sidebar: {
         view: {
           title: "侧边栏视图",

@@ -3271,6 +3271,10 @@ export const en = {
         title: "Chat outline",
         description: "Show an outline for jumping between prompts",
       },
+      promptAnchor: {
+        title: "Keep sent prompt in view",
+        description: "Show a sent prompt near the top while the reply appears below it",
+      },
       sidebar: {
         view: {
           title: "Sidebar view",

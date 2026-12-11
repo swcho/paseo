@@ -3136,6 +3136,10 @@ export const ja: TranslationResources = {
         title: "チャットのアウトライン",
         description: "プロンプト間を移動するためのアウトラインを表示します",
       },
+      promptAnchor: {
+        title: "送信したプロンプトを表示したままにする",
+        description: "返信が下に表示される間、送信したプロンプトを画面上部に保つ",
+      },
       sidebar: {
         view: {
           title: "サイドバーのビュー",

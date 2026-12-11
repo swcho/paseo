@@ -3150,6 +3150,10 @@ export const ar: TranslationResources = {
         title: "مخطط المحادثة",
         description: "عرض مخطط للتنقل بين المطالبات",
       },
+      promptAnchor: {
+        title: "إبقاء الطلب المرسل ظاهرًا",
+        description: "يعرض الطلب المرسل بالقرب من الأعلى بينما يظهر الرد أسفله",
+      },
       sidebar: {
         view: {
           title: "عرض الشريط الجانبي",

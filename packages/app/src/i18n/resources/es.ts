@@ -3176,6 +3176,11 @@ export const es: TranslationResources = {
         title: "Esquema del chat",
         description: "Muestra un esquema para saltar entre instrucciones",
       },
+      promptAnchor: {
+        title: "Mantener visible el prompt enviado",
+        description:
+          "Muestra el prompt enviado cerca de la parte superior mientras la respuesta aparece debajo",
+      },
       sidebar: {
         view: {
           title: "Vista de la barra lateral",

@@ -3189,6 +3189,10 @@ export const ko: TranslationResources = {
         title: "채팅 개요",
         description: "프롬프트 사이를 이동하기 위한 개요 표시",
       },
+      promptAnchor: {
+        title: "보낸 프롬프트 유지",
+        description: "답변이 아래에 표시되는 동안 보낸 프롬프트를 화면 위쪽에 유지",
+      },
       sidebar: {
         view: {
           title: "사이드바 보기",

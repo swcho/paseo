@@ -60,6 +60,13 @@ scroll offset it was taken at, because the browser clamps `scrollTop` when a col
 content past the offset, before the reconcile reads it. Restoring from the clamped offset would
 apply the shrink twice.
 
+A sent prompt also stops following output: it settles near the top of the viewport and the reply
+grows below it (`prompt-anchor.ts`). A spacer after the content holds the scroll room the reply has
+not filled yet. It only shrinks, and it shrinks in the resize observer's layout, so the scroll height
+stays put while the reply grows. Following resumes once the reply fills the spacer and the reader
+reaches the end. The Chat setting `promptAnchorEnabled` turns this off, and native still follows the
+end on send.
+
 ## Native
 
 On compact layouts, tool calls and tool-call groups open a sheet instead of expanding, so they do

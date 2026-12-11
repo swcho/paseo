@@ -37,6 +37,10 @@ export function ChatSection() {
     (chatOutlineEnabled: boolean) => void updateSettings({ chatOutlineEnabled }),
     [updateSettings],
   );
+  const changePromptAnchor = useCallback(
+    (promptAnchorEnabled: boolean) => void updateSettings({ promptAnchorEnabled }),
+    [updateSettings],
+  );
 
   return (
     <View>
@@ -61,6 +65,15 @@ export function ChatSection() {
               hint={t("settings.appearance.chatOutline.description")}
               value={settings.chatOutlineEnabled}
               onValueChange={changeChatOutline}
+            />
+          )}
+          {/* Native lists still follow the end when a prompt is sent. */}
+          {isNative ? null : (
+            <SettingsSwitch
+              label={t("settings.appearance.promptAnchor.title")}
+              hint={t("settings.appearance.promptAnchor.description")}
+              value={settings.promptAnchorEnabled}
+              onValueChange={changePromptAnchor}
             />
           )}
         </SettingsCard>
